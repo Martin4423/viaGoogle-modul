@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts
+/build/
+/dist/
+build.zip
+
+# Claude Code
+.claude/
+
+# Environment
+.env
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
